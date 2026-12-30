@@ -15,3 +15,11 @@ A turn-based tactical football game for Android, iPhone and the web. Draw a rout
 <a href="foot-tact/"><img src="foot-tact/screenshots/plan.png" width="520" alt="Planning a turn, with routes drawn for four players"></a>
 
 **[See more and play it](foot-tact/)**
+
+## [SlowStrat](slowstrat/)
+
+A slow, multiplayer strategy game played through Slack, set in early medieval Ireland. You rule by letter, and an order or a report can take days to arrive.
+
+<a href="slowstrat/"><img src="slowstrat/screenshots/orders.png" width="400" alt="King Aodh orders General Conall to march, and hears of the general's arrival a week late"></a>
+
+**[Read about it](slowstrat/)** (the game itself is private)
