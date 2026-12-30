@@ -23,3 +23,11 @@ A slow, multiplayer strategy game played through Slack, set in early medieval Ir
 <a href="slowstrat/"><img src="slowstrat/screenshots/orders.png" width="400" alt="King Aodh orders General Conall to march, and hears of the general's arrival a week late"></a>
 
 **[Read about it](slowstrat/)** (the game itself is private)
+
+## [quickRS, with extra practice pages](quickrs/)
+
+My version of [quickRS](https://github.com/arpan2711/quickRS-player), a guitar practice player by [arpan2711](https://github.com/arpan2711). I added scales, licks, strumming patterns, songs made from guitar tabs, and an Android app.
+
+<a href="quickrs/"><img src="quickrs/screenshots/scales.png" width="520" alt="The Scales page, with a blues scale shown on the guitar neck"></a>
+
+**[See more and download it](quickrs/)**
