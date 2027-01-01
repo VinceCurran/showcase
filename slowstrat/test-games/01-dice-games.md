@@ -26,7 +26,7 @@ Each of the 40 main games had one of every computer player, and ran from 1 Janua
 
 ## What is too strong or too weak
 
-The ideas in the last column are suggestions. None of them has been decided, and no rules have changed yet.
+The last column holds the ideas this run led to. Three have since been built: letters count for less, speakers can be given a budget for bribes, and spies can learn who a ruler means to vote for.
 
 | Part of the game | What happened | Idea |
 |---|---|---|

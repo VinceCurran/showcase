@@ -4,6 +4,7 @@ Before people play [Ard Rí](../), computer players play it, to show which rules
 
 | Run | Date | Games | Who played the characters | What it showed |
 |---|---|---|---|---|
+| [2. The first game played by Claude](02-first-ai-game.md) | 1 January 2027 | 1 | Claude Haiku 5.5 | Claude can play the game, but plays it safe. None of its ten rulers won |
 | [1. Dice games](01-dice-games.md) | 1 January 2027 | 92 | Dice | Writing friendly letters to every ruler beats everything else |
 
-Next come games in which Claude, an AI model, plays the characters. They will run one at a time, so that each can learn from the one before.
+Claude is an AI model. The games it plays run one at a time, so that each can learn from the one before.

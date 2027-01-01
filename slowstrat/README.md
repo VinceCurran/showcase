@@ -61,7 +61,7 @@ You type short commands to the game in Slack, such as `order Conall to move to U
 
 ## Test games
 
-Computer players test the rules by playing whole games. In the first 92, writing friendly letters to every ruler beat silver, spies and plots, so that is the first thing to fix.
+Computer players test the rules by playing whole games. In the first 92, writing friendly letters to every ruler beat silver, spies and plots, so letters now count for less. Claude has played its first game too.
 
 **[See the results of every run](test-games/)**
 
