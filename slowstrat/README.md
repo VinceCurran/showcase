@@ -59,6 +59,12 @@ Ireland is split into 10 provinces, based on the kingdoms of about 1066. They ho
 
 You type short commands to the game in Slack, such as `order Conall to move to Uí Maine` or `show map`. It can also be set up with Claude, an AI model, which lets you write in plain English and has Claude choose what the characters do and write their letters. Without it, dice and each character's personality decide.
 
+## Test games
+
+Computer players test the rules by playing whole games. In the first 92, writing friendly letters to every ruler beat silver, spies and plots, so that is the first thing to fix.
+
+**[See the results of every run](test-games/)**
+
 ## What isn't in it yet
 
 There are no battles between kingdoms, and you can't take a rival's land. For now, rulers compete through letters, silver, spies, seized messages and plots.
