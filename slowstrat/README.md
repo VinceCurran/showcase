@@ -73,7 +73,7 @@ You type short commands to the game in Slack, such as `order Conall to move to U
 
 ## Test games
 
-Computer players test the rules by playing whole games. In the first 92, writing friendly letters to every ruler beat silver, spying and plots, so letters now count for less. Claude has played its first game too.
+Computer players test the rules by playing whole games. In the first 92, writing friendly letters to every ruler beat silver, spying and plots, so letters now count for less. Claude has played its first game too, and it is [told as a short story](test-games/02-first-ai-game.md).
 
 **[See the results of every run](test-games/)**
 
