@@ -32,7 +32,7 @@ Bébinn was forty-nine. Tuathal was fifty-one.
 
 ---
 
-What he wanted was Dúnchad's vote, and Dúnchad was a hard man to buy. He wouldn't name his voice until he had spoken with Lord Áed, and Lord Áed wouldn't come. Tuathal wrote back grandly that Áed was his own man, and that he would send him along. This was a surprising thing to say. Áed was one of Dúnchad's own lords.
+What he wanted was Dúnchad's vote, and Dúnchad was a hard man to buy. He wouldn't name his voice until he had spoken with Lord Áed, and Lord Áed wouldn't come. *Lord Áed is my man*, Tuathal wrote back grandly, and promised to send him along. This was a surprising thing to say. Áed was one of Dúnchad's own lords.
 
 Then he had a better idea. He called in his brother Niall, who was twenty-seven, and told him to go to Dúnchad's hall unseen, and listen.
 
