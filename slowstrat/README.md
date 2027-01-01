@@ -27,7 +27,7 @@ A day in the game lasts a real day, and travellers stop for the night unless the
 
 Every year on 1 February, the old feast of Imbolc, the rulers of Ireland choose an Ard Rí at Tara. Each kingdom has one vote, and it takes more than half to win. If nobody gets that, the top two go to a second round.
 
-You send someone to speak for you, which can take weeks on the road, and try to win over the other rulers with letters and silver. Your speaker can offer silver for votes at Tara, and another player may buy your speaker. Nobody can stop or read messages to and from the speakers.
+You send someone to speak for you, which can take weeks on the road, and try to win over the other rulers. Letters alone only go so far. After that a ruler wants something from you, such as cattle, silver or a raid on someone who wronged them, and friendship fades if you let it. Your speaker can spend silver on votes at Tara, and another player may buy your speaker. Nobody can stop or read messages to and from the speakers.
 
 To win with votes from all ten provinces is to rule *without opposition*, the greatest win there is.
 
@@ -35,11 +35,23 @@ To win with votes from all ten provinces is to rule *without opposition*, the gr
 
 - **Rule by messenger.** Orders, reports and letters all ride across the map, and some never arrive.
 - **Work from old news.** You never see where anyone is now, only where they were last reported and how long ago.
-- **Choose who does what.** Nobody is a general or a spy by trade. Take people into your service, judge what they're good at, and give them work. You can change it later.
+- **Choose who does what.** Nobody is a general or an envoy by trade. Take people into your service, judge what they're good at, and give them work, from leading your warriors to spying. You can change it later.
 - **Play to your own strengths.** Your ruler has skills too, such as how well they read people or win goodwill. Skills grow slowly with use, and if you ask your court how good yours are, they flatter you.
-- **Send envoys and spies.** An envoy is received openly at a rival's court, and sent home if caught prying. A spy hides, reads other rulers' letters and risks being killed.
+- **Find out what rivals are up to.** Send someone openly as your envoy, and they are received at a rival's court, and sent home if caught prying. Or send them unseen to spy. They can read other rulers' letters, or learn who a ruler means to vote for, but may be killed if caught.
 - **Stop a rival's messengers.** Your warriors can seize letters on the road, but the messenger rides home and tells their ruler who did it.
 - **Deal with other players.** Each one plays in a private chat with the game, and can only reach the others in the game by letter.
+
+## Cattle, raids and hostages
+
+Wealth is counted in cows. Your land pays its rent in cattle, which also pay your people's wages. Cows die of old age, so you can't hoard them for ever. Silver is scarce: there is a fixed amount in all Ireland, and none is ever made.
+
+- **Raid your neighbours.** Your warriors can drive off a rival's cattle. The victim's men give chase, and may win them back.
+- **Settle the quarrel.** Whoever was raided has a month to demand payment, raid back or let it go. Raiding without cause costs you friends, and friends are votes.
+- **Go after the famous herds.** Twelve have a name, such as the Brown Bull Herd. They bring wealth and admiration, and their holders can hide them or give them away.
+- **Ransom captives.** The leader of a beaten war band may be taken alive, and sent home for a price.
+- **Make other rulers submit.** One who does gives you a grown relative as a hostage, pays 30 cows a year and is expected to support you at Tara. In return you can't raid them, and must help when someone else does.
+
+Nobody may set out on a raid around the vote at Tara, and new players are left in peace for their first month.
 
 ## Your people have minds of their own
 
@@ -61,12 +73,12 @@ You type short commands to the game in Slack, such as `order Conall to move to U
 
 ## Test games
 
-Computer players test the rules by playing whole games. In the first 92, writing friendly letters to every ruler beat silver, spies and plots, so that is the first thing to fix.
+Computer players test the rules by playing whole games. In the first 92, writing friendly letters to every ruler beat silver, spying and plots, so letters now count for less. Claude has played its first game too.
 
 **[See the results of every run](test-games/)**
 
 ## What isn't in it yet
 
-There are no battles between kingdoms, and you can't take a rival's land. For now, rulers compete through letters, silver, spies, seized messages and plots.
+War bands fight over cattle, but there are no battles between armies, and you can't take a rival's land.
 
-Being Ard Rí is an honour with no powers yet. Marriages, hostages and bringing disputes to the Ard Rí are planned.
+Being Ard Rí is an honour with no powers yet. Marriages and bringing disputes to the Ard Rí are planned.
