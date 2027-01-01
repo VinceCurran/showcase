@@ -8,7 +8,7 @@ It has a home screen widget, stop notifications and backups, and shows miles, ki
 
 <a href="middle-earth-walking/"><img src="middle-earth-walking/screenshots/map.png" width="260" alt="The map, with your place on the road and where everyone else is that day"></a>
 
-**[See more, download it and how to install it](middle-earth-walking/)**
+**[See more and install it](middle-earth-walking/)**
 
 ## [Foot Tact](foot-tact/)
 
