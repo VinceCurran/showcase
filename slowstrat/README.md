@@ -26,6 +26,7 @@ A day in the game lasts a real day, and travellers stop for the night unless the
 - **Rule by messenger.** Orders, reports and letters all ride across the map, and some never arrive.
 - **Work from old news.** You never see where anyone is now, only where they were last reported and how long ago.
 - **Choose who does what.** Nobody is a general or a spy by trade. Take people into your service, judge what they're good at, and give them work. You can change it later.
+- **Play to your own strengths.** Your ruler has skills too, such as how well they read people or win goodwill. Skills grow slowly with use, and if you ask your court how good yours are, they flatter you.
 - **Send envoys and spies.** An envoy is received openly at a rival's court, and sent home if caught prying. A spy hides, reads other rulers' letters and risks being killed.
 - **Stop a rival's messengers.** Your warriors can seize letters on the road, but the messenger rides home and tells their ruler who did it.
 - **Deal with other players.** Each one plays in a private chat with the game, and can only reach the others in the game by letter.
