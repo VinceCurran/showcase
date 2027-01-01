@@ -11,12 +11,12 @@ Each of the 40 main games had one of every computer player, and ran from 1 Janua
 | Player | How they play | Won 2027 | Won 2028 |
 |---|---|--:|--:|
 | Letter writer | 12 letters to other rulers every 3 days | 15 | 37 |
-| Balanced | Some letters, gifts, help at home, a spy hunter | 12 | 3 |
+| Balanced | Some letters, gifts, help at home, someone rooting out spying | 12 | 3 |
 | Caretaker | One letter home a week | 3 | 0 |
 | Briber | All silver goes on gifts and bribes | 2 | 0 |
 | Schemer | Pays rivals' relatives to rebel | 2 | 0 |
 | Highwayman | Robs messengers at a crossroads | 2 | 0 |
-| Spymaster | Spies at Tara and at rivals' seats | 1 | 0 |
+| Spymaster | Sends people to spy at Tara and at rivals' seats | 1 | 0 |
 | Rulers played by the game | | 3 | 0 |
 
 - **The first vote is open.** It took two rounds in all 40 games, because a month is too short to win many friends.
@@ -26,7 +26,7 @@ Each of the 40 main games had one of every computer player, and ran from 1 Janua
 
 ## What is too strong or too weak
 
-The last column holds the ideas this run led to. Three have since been built: letters count for less, speakers can be given a budget for bribes, and spies can learn who a ruler means to vote for.
+The last column holds the ideas this run led to. Three have since been built: letters count for less, speakers can be given a budget for bribes, and someone sent to spy can learn who a ruler means to vote for.
 
 | Part of the game | What happened | Idea |
 |---|---|---|
@@ -35,7 +35,7 @@ The last column holds the ideas this run led to. Three have since been built: le
 | Bribes at Tara | Nearly useless. Of 211 offers, 14 were taken, 58 were refused, and 139 found the wrong person or nobody there | Let a speaker be told in advance to spend up to a set amount on whoever will take it |
 | Backing a coup | No use against a player who is paying attention: 78,000 oz bought no coups. 39 backed coups beat absent players, but those kings fell just as fast without a backer | Let silver speed up a plot, and let neglect of one relative matter more |
 | Robbing messengers | A strong nuisance with no answer to it: about 820 messengers a game | Let victims complain at Tara, or send warriors to clear the road |
-| Spies | They read about 46 letters a game, but nothing they learned helped win votes | Let them find out who a ruler means to vote for, and why |
+| Spying | People sent to spy read about 46 letters a game, but nothing they learned helped win votes | Let them find out who a ruler means to vote for, and why |
 
 Limiting letters isn't enough by itself. In a trial copy of the game that capped what letters can win and let friendship fade each month, the writer still won 12 of 16 votes in 2028, against 14 before. Rulers need other reasons to choose someone, such as pledges, hostages and honour.
 
