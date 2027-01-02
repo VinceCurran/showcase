@@ -278,7 +278,7 @@ Claude Haiku 5.5 gave 11,326 answers in this game, at the half price charged for
 
 - **Nobody had a reason to raid.** Their notes kept repeating that a raid without just cause costs reputation, and nobody ever wronged them. Rulers played by the game itself made only three raids, all on each other.
 - **Leading the warriors costs a lord his cattle.** Claude's rulers sent lords away to lead the warriors or to sit at other courts, and thieves came while they were gone. There were 28 thefts of 20 cows each. The game warned of this, but few rulers acted on it.
-- **Rulers forget they've been paid.** Niall, Toirdelbach and Magnus each thanked one of Claude's rulers for silver and then wrote that it hadn't come. Four of the ten paid the same debt more than once.
+- **Rulers deny they've been paid.** Niall, Toirdelbach and Magnus each thanked one of Claude's rulers for silver and also wrote that it hadn't come. The payment was there in the record Claude is given when it answers for them, but it misread it. Toirdelbach thanked Cormacán for 20 oz and denied having it in two letters sent on the same day. Four of the ten paid the same debt more than once.
 - **A letter went to the wrong Brian.** King Aodh's brother and the King of Uí Duach share a name, and the game picked the king.
 - **Envoys couldn't report on their hosts.** Nine of the ten tried to ask someone for a report on another ruler, 22 times in all, and were told they knew nobody of that name.
 - **The same warning came again and again.** Oisín heard about his aunt twenty times, in the same words.
@@ -286,6 +286,6 @@ Claude Haiku 5.5 gave 11,326 answers in this game, at the half price charged for
 
 ### What changes next
 
-Planned fixes are to let rulers remember what they have been paid, to take a plain name as your own family first, and to let an envoy report on their host. Since this game was played, rulers have also gained the power to visit each other and strike bargains that hold, which should help with talks that go nowhere.
+Planned fixes are to tell whoever answers a letter outright what has arrived from the writer, to take a plain name as your own family first, to let an envoy report on their host, and to repeat a warning about the same person at most once every 30 days. Claude's rulers will also be told that sending a lord away leaves their herds open to thieves. Only the next game can show whether payments are now read correctly. Since this game was played, rulers have also gained the power to visit each other and strike bargains that hold, which should help with talks that go nowhere.
 
 One bigger question hasn't been decided: whether rulers played by the game should raid more in summer, so that everyone has a reason to fight back.
