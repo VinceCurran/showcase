@@ -20,9 +20,10 @@ My version of [quickRS](https://github.com/arpan2711/quickRS-player), a free pra
 - **Scales.** See a scale's boxes on the neck in any key and tuning. The app marks the notes it hears you play.
 - **Licks.** 20 blues licks to hear, then play back, with the tempo stepping up as you get them clean.
 - **Strumming.** 32 patterns, on one chord or through a progression. It shows how early or late each strum was.
-- **Songs from guitar tabs.** Turn a tab saved as a PDF or picture into a song you can play along to.
+- **Songs from guitar tabs.** Turn a tab saved as a PDF or picture into a song you can play along to, inside the app. On Android, you can share the PDF to quickRS from another app. Check any bars with bends, slides, hammer-ons, triplets or repeats, as reading those has had the least testing.
 - **Chord shapes over the tab.** Chord boxes with finger numbers appear where your hand moves to a new shape.
-- **Sync.** Keep songs, scores and settings the same on your devices over home Wi-Fi, with no account.
+- **Sync.** Keep songs, scores and settings the same on your devices over home Wi-Fi, with no account. You choose which of the three to sync.
+- **Share a song.** Send a song's file to another app on Android 10 or later, or find it in its folder on a computer.
 - **An Android app**, and easier use of a USB guitar interface on Android and Linux.
 
 ## What comes from the original

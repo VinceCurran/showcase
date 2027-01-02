@@ -30,7 +30,9 @@ A slow, multiplayer strategy game played through Slack, set in the Ireland of ab
 
 ## [quickRS, with extra practice pages](quickrs/)
 
-My version of [quickRS](https://github.com/arpan2711/quickRS-player), a guitar practice player by [arpan2711](https://github.com/arpan2711). I added scales, licks, strumming patterns, songs made from guitar tabs, and an Android app.
+My version of [quickRS](https://github.com/arpan2711/quickRS-player), a free guitar and bass practice player by [arpan2711](https://github.com/arpan2711). The original shows the Rocksmith 2014 songs you own as scrolling tab or a 3D note highway, and listens as you play along.
+
+I added pages for scales, blues licks and strumming, and an Android app. My version also turns a guitar tab PDF into a song you can play along to, with chord shapes above the notes, and keeps songs, scores and settings the same on your devices over home Wi-Fi. It's an early version, for Android and Linux.
 
 <a href="quickrs/"><img src="quickrs/screenshots/scales.png" width="520" alt="The Scales page, with a blues scale shown on the guitar neck"></a>
 
