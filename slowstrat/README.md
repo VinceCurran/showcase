@@ -25,9 +25,9 @@ A day in the game lasts a real day, and travellers stop for the night unless the
 
 ## Becoming High King
 
-Every year on 1 February, the old feast of Imbolc, the rulers of Ireland choose an Ard Rí at Tara. Each kingdom has one vote, and it takes more than half to win. If nobody gets that, the top two go to a second round.
+Every year on 1 February, the old feast of Imbolc, the rulers of Ireland choose an Ard Rí at Tara. Each kingdom has one vote, and it takes more than half to win. If nobody gets that, the top two go to a second round three weeks later.
 
-You send someone to speak for you, which can take weeks on the road, and try to win over the other rulers. Letters alone only go so far. After that a ruler wants something from you, such as cattle, silver or a raid on someone who wronged them, and friendship fades if you let it. Your speaker can spend silver on votes at Tara, and another player may buy your speaker. Nobody can stop or read messages to and from the speakers.
+You send someone to speak for you, which can take weeks on the road, and try to win over the other rulers. Letters alone only go so far. After that a ruler wants something from you, such as cattle, silver or a raid on someone who wronged them, and friendship fades if you let it. You can also meet a ruler and have them swear you their vote. Your speaker can spend silver on votes at Tara, and another player may buy your speaker. Nobody can stop or read messages to and from the speakers.
 
 To win with votes from all ten provinces is to rule *without opposition*, the greatest win there is.
 
@@ -39,11 +39,27 @@ To win with votes from all ten provinces is to rule *without opposition*, the gr
 - **Play to your own strengths.** Your ruler has skills too, such as how well they read people or win goodwill. Skills grow slowly with use, and if you ask your court how good yours are, they flatter you.
 - **Find out what rivals are up to.** Send someone openly as your envoy, and they are received at a rival's court, and sent home if caught prying. Or send them unseen to spy. They can read other rulers' letters, or learn who a ruler means to vote for, but may be killed if caught.
 - **Stop a rival's messengers.** Your warriors can seize letters on the road, but the messenger rides home and tells their ruler who did it.
-- **Deal with other players.** Each one plays in a private chat with the game, and can only reach the others in the game by letter.
+- **Deal with other players.** Each one plays in a private chat with the game, and can only reach the others through the game, by letter or by going to meet them.
+
+## Standing
+
+Every ruler has a public standing from 0 to 100. Most of it is reputation, and the rest is the size of their herds. The order is announced four times a year, and one of those is the morning of the vote.
+
+Reputation comes from what others hear you have done. Helping a ruler who was raided raises it. Raiding without cause, robbing messengers or breaking an oath lowers it. Plots and bribes cost nothing, because nobody hears of them.
+
+Standing sways votes at Tara, and your own people are more patient with a ruler who stands high. If your reputation falls too low, you can't be chosen as Ard Rí at all.
+
+## Meetings and bargains
+
+Anyone can promise anything in a letter, and lie. To make a promise hold, two rulers have to meet.
+
+You can ride to another ruler's seat, or agree to meet at a place such as Tara. Once a meeting is agreed, both of you set out in good time without being told again. Face to face, you can trade cattle, silver, a famous herd, a captive's freedom, a year's peace or a vote at the next Tara.
+
+Breaking a sworn peace or vote badly hurts your reputation, and gives the other ruler just cause to raid you. Travelling has its risks too: your guards fight worse without you, so an unhappy kingdom is a reason to stay at home.
 
 ## Cattle, raids and hostages
 
-Wealth is counted in cows. Your land pays its rent in cattle, which also pay your people's wages. Cows die of old age, so you can't hoard them for ever. Silver is scarce: there is a fixed amount in all Ireland, and none is ever made.
+Wealth is counted in cows. Your land pays its rent in cattle, which also pay your people's wages. Cows die of old age, so you can't hoard them for ever. Silver is scarce: there is never more than a fixed amount in all Ireland.
 
 - **Raid your neighbours.** Your warriors can drive off a rival's cattle. The victim's men give chase, and may win them back.
 - **Settle the quarrel.** Whoever was raided has a month to demand payment, raid back or let it go. Raiding without cause costs you friends, and friends are votes.
@@ -52,6 +68,22 @@ Wealth is counted in cows. Your land pays its rent in cattle, which also pay you
 - **Make other rulers submit.** One who does gives you a grown relative as a hostage, pays 30 cows a year and is expected to support you at Tara. In return you can't raid them, and must help when someone else does.
 
 Nobody may set out on a raid around the vote at Tara, and new players are left in peace for their first month.
+
+## The seasons
+
+The game follows the real calendar, and the time of year matters.
+
+- **Summer** is for raiding, when a war band is least likely to be caught.
+- **Autumn** brings the harvest, which can fail.
+- **Winter** is hard. War bands are slower and easier to catch, and some of the cattle they take die on the way home. Herds shrink, and recover in spring. Nobody has to answer a winter raid until 1 March.
+
+## Ports and hired fighters
+
+Six ports buy cattle with silver: Dublin, Waterford, Limerick, Cork, Wexford and Larne. Your drovers may be days on the road, and can be robbed on the way there or back. Each port holds only so much silver, and the more it has spent, the less it pays. Ships bring more in May, August and November.
+
+- **Hire fighters.** Four of the ports have bands of 30 for hire, who fight beside your own warriors. They take only silver, every month. If you can't pay, they leave, and take some of your cows with them.
+- **Win over a port.** A port may submit to a ruler who stands high, has plenty of warriors and lives nearby. That ruler then gets a tenth of the silver other rulers earn there, until someone who stands higher asks for the port.
+- **Buy wine.** Waterford sells it, and it makes a more welcome gift than plain silver.
 
 ## Your people have minds of their own
 
@@ -65,7 +97,7 @@ Some of them are family. Only royal kin can take a throne, so your brother, sist
 
 ## The map
 
-Ireland is split into 10 provinces, based on the kingdoms of about 1066. They hold 38 *tuatha* (small kingdoms) and 200 districts, joined by roads that take a day or more to travel. Each player rules one *tuath*, with the lords who hold land in it. The game plays the king or queen of every *tuath* without a player. They write and vote too, and the ambitious ones compete for the title. The game draws a map of who rules where.
+Ireland is split into 10 provinces, based on the kingdoms of about 1066. They hold 38 *tuatha* (small kingdoms) and 200 districts, joined by roads that take a day or more to travel. The north has bigger herds, but only the poorest port. Each player rules one *tuath*, with the lords who hold land in it. The game plays the king or queen of every *tuath* without a player. They write and vote too, and the ambitious ones compete for the title. The game draws a map of who rules where.
 
 ## How it's played
 
