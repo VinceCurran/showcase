@@ -20,7 +20,7 @@ A turn-based tactical football game for Android, iPhone and the web. Draw a rout
 
 ## [Ard Rí](slowstrat/)
 
-A slow, multiplayer strategy game played through Slack, set in the Ireland of about 1066. You rule a small kingdom by letter, and an order or a report can take days to arrive. You can raid your neighbours' cattle, take hostages and send people to spy. Your lords and family have minds of their own, and may turn on a ruler who neglects them.
+A slow, multiplayer strategy game played through Slack, set in the Ireland of about 1066. You rule a small kingdom by letter, and an order or a report can take days to arrive. You can raid your neighbours' cattle, take hostages, send people to spy, or ride to meet a rival and strike a bargain. Your lords and family have minds of their own, and may turn on a ruler who neglects them.
 
 *Ard Rí* means High King. Once a year, every kingdom sends someone to Tara to vote for one. The game used to be called SlowStrat, and it's still being built.
 
