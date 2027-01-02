@@ -98,8 +98,11 @@ Hungry land eats its own cattle, keeps half its warriors at home and turns its l
 - **Build granaries.** One with enough in reserve makes good a failed harvest, so nobody goes hungry.
 - **Buy grain at the ports.** It is cheapest in autumn, dearest in spring, and dearer still in a year when harvests fail all over Ireland. The ports can run out.
 - **Move grain** from a lord who has plenty to one who has none.
+- **Raid a rival's granary,** once you have heard of one from somebody at that ruler's court or in the land itself. Cattle walk home but grain has to be carried, so the way back is slower and you are more likely to be chased.
 
-Other rulers go hungry too. Some of them would sooner raid for food than spend their own herd, and a raid does less harm to a ruler's name when their people are starving.
+Other rulers go hungry too. Some of them would sooner raid for food than spend their own herd, and a raid without good cause does less harm to a ruler's name when their people are starving. Your granaries are what they look for first.
+
+You can also send grain to another ruler as a gift. It wins more goodwill if they have hungry land, and adds to your reputation.
 
 ## Ports and hired fighters
 
@@ -137,6 +140,6 @@ Computer players test the rules by playing whole games. In the first 92, writing
 
 ## What isn't in it yet
 
-War bands fight over cattle, but there are no battles between armies, and you can't take a rival's land. Raiding a rival's granary and sending another ruler a gift of grain are on their way.
+War bands fight over cattle, but there are no battles between armies, and you can't take a rival's land.
 
 Being Ard Rí is an honour with no powers yet. Marriages and bringing disputes to the Ard Rí are planned.
