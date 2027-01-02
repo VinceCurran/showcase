@@ -12,7 +12,7 @@ The game is private and still being built, so there is nothing to download or pl
 <img src="screenshots/letters.png" width="400" alt="Letters from lords who pledge support, ask for a judgment in a feud and complain of silence, and one from a rival king who wants to be Ard Rí">
 <img src="screenshots/envoy.png" width="400" alt="Dallán, sent openly to King Niall's court as an envoy, reports who is there and where one of Niall's lords was last heard of">
 <img src="screenshots/family.png" width="400" alt="King Aodh's royal kin: who is grown and could claim the throne, and who is still too young">
-<img src="screenshots/map.png" width="400" alt="The map of Ireland, with each of the 38 small kingdoms coloured and named for its king or queen">
+<img src="screenshots/map.png" width="400" alt="The map of Ireland, with each of the 38 small kingdoms coloured and named for its king or queen, and the six ports marked">
 </p>
 
 These are the game's own replies and map from a short sample game, shortened and drawn as a chat.
