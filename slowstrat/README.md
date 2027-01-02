@@ -102,7 +102,7 @@ Hungry land eats its own cattle, keeps half its warriors at home and turns its l
 
 Other rulers go hungry too. Some of them would sooner raid for food than spend their own herd, and a raid without good cause does less harm to a ruler's name when their people are starving. Your granaries are what they look for first.
 
-You can also send grain to another ruler as a gift. It wins more goodwill if they have hungry land, and adds to your reputation.
+You can also send grain to another ruler as a gift. If they have hungry land, it wins more goodwill and adds to your reputation.
 
 ## Ports and hired fighters
 
