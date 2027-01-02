@@ -289,3 +289,5 @@ Claude Haiku 5.5 gave 11,326 answers in this game, at the half price charged for
 Planned fixes are to tell whoever answers a letter outright what has arrived from the writer, to take a plain name as your own family first, to let an envoy report on their host, and to repeat a warning about the same person at most once every 30 days. Claude's rulers will also be told that sending a lord away leaves their herds open to thieves. Only the next game can show whether payments are now read correctly. Since this game was played, rulers have also gained the power to visit each other and strike bargains that hold, which should help with talks that go nowhere.
 
 One bigger question hasn't been decided: whether rulers played by the game should raid more in summer, so that everyone has a reason to fight back.
+
+*Update, later on 2 January 2027: the fixes are now in the game, and restless rulers do raid more in summer.*

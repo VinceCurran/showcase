@@ -265,3 +265,5 @@ Claude Haiku 5.5 gave 8,483 answers in this game, at the half price charged for 
 ### What changes next
 
 Planned fixes are to put a day's road reports into one message, remind rulers to name a second choice, and tell them what has really arrived. Two bigger ideas haven't been decided: letting rulers visit each other's courts to strike a bargain, and leaving more time before the second round.
+
+*Update, 2 January 2027: all of these are now in the game.*

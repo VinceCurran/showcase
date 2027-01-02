@@ -1,6 +1,6 @@
 # Ard Rí
 
-A slow, multiplayer strategy game played through Slack, set in the Ireland of about 1066. You rule a small kingdom by letter, and a letter can take days to arrive.
+A slow, multiplayer strategy game played through Slack or Telegram, set in the Ireland of about 1066. You rule a small kingdom by letter, and a letter can take days to arrive.
 
 *Ard Rí* means High King, and becoming one is the aim. The game used to be called SlowStrat.
 
@@ -49,6 +49,17 @@ Reputation comes from what others hear you have done. Helping a ruler who was ra
 
 Standing sways votes at Tara, and your own people are more patient with a ruler who stands high. If your reputation falls too low, you can't be chosen as Ard Rí at all.
 
+## The council
+
+Whoever does the work at your seat can advise you on it. Put someone in charge of the grain and herds, the warriors or trouble at home, and they speak for it on your council.
+
+- **Ask what to do next.** They name up to three things, the most pressing first.
+- **Ask what happened.** They remember the letters and news you were sent, so you can ask what has passed between you and another king in the last ten days.
+- **Ask how the game works,** such as how to raid.
+- **Ask for an opinion.** This is where to be careful. A poor judge of cattle gives poor advice, and someone with a grudge or a plot may mislead you on purpose. Sometimes you will feel that they are holding something back.
+
+They write to you once a month, and sooner only if something can't wait.
+
 ## Meetings and bargains
 
 Anyone can promise anything in a letter, and lie. To make a promise hold, two rulers have to meet.
@@ -73,17 +84,30 @@ Nobody may set out on a raid around the vote at Tara, and new players are left i
 
 The game follows the real calendar, and the time of year matters.
 
-- **Summer** is for raiding, when a war band is least likely to be caught.
-- **Autumn** brings the harvest, which can fail.
+- **Summer** is for raiding, when a war band is least likely to be caught. The restless rulers among your neighbours know it too.
+- **Autumn** brings the harvest, on 1 September. It can fail.
 - **Winter** is hard. War bands are slower and easier to catch, and some of the cattle they take die on the way home. Herds shrink, and recover in spring. Nobody has to answer a winter raid until 1 March.
+
+## Food and hunger
+
+Every lord's land eats grain all year, and the harvest refills its stores. A good or ordinary harvest lasts until the next one. After a failed one, the grain runs out around the middle of February.
+
+Hungry land eats its own cattle, keeps half its warriors at home and turns its lord against you. Your reputation suffers as well. You can prepare for it, or put it right:
+
+- **Send food.** Enough cattle or silver will see a lord's land through to the next harvest.
+- **Build granaries.** One with enough in reserve makes good a failed harvest, so nobody goes hungry.
+- **Buy grain at the ports.** It is cheapest in autumn, dearest in spring, and dearer still in a year when harvests fail all over Ireland. The ports can run out.
+- **Move grain** from a lord who has plenty to one who has none.
+
+Other rulers go hungry too. Some of them would sooner raid for food than spend their own herd, and a raid does less harm to a ruler's name when their people are starving.
 
 ## Ports and hired fighters
 
-Six ports buy cattle with silver: Dublin, Waterford, Limerick, Cork, Wexford and Larne. Your drovers may be days on the road, and can be robbed on the way there or back. Each port holds only so much silver, and the more it has spent, the less it pays. Ships bring more in May, August and November.
+Six ports buy cattle with silver, and sell grain. They go by their Irish names: Áth Cliath (Dublin), Port Láirge (Waterford), Luimneach (Limerick), Corcaigh (Cork), Loch Garman (Wexford) and Latharna (Larne). The game understands the English names too. Your drovers may be days on the road, and can be robbed on the way there or back. Each port holds only so much silver, and the more it has spent, the less it pays. Ships bring more in May, August and November.
 
 - **Hire fighters.** Four of the ports have bands of 30 for hire, who fight beside your own warriors. They take only silver, every month. If you can't pay, they leave, and take some of your cows with them.
 - **Win over a port.** A port may submit to a ruler who stands high, has plenty of warriors and lives nearby. That ruler then gets a tenth of the silver other rulers earn there, until someone who stands higher asks for the port.
-- **Buy wine.** Waterford sells it, and it makes a more welcome gift than plain silver.
+- **Buy wine.** Port Láirge sells it, and it makes a more welcome gift than plain silver.
 
 ## Your people have minds of their own
 
@@ -101,7 +125,9 @@ Ireland is split into 10 provinces, based on the kingdoms of about 1066. They ho
 
 ## How it's played
 
-You type short commands to the game in Slack, such as `order Conall to move to Uí Maine` or `show map`. It can also be set up with Claude, an AI model, which lets you write in plain English and has Claude choose what the characters do and write their letters. Without it, dice and each character's personality decide.
+You play in Slack or in Telegram, and players on both share the same game. On Telegram there are buttons for the common commands, and new players need an invitation.
+
+You type short commands, such as `order Conall to move to Uí Maine` or `show map`. It can also be set up with Claude, an AI model, which lets you write in plain English and has Claude choose what the characters do and write their letters. Without it, dice and each character's personality decide.
 
 ## Test games
 
@@ -111,6 +137,6 @@ Computer players test the rules by playing whole games. In the first 92, writing
 
 ## What isn't in it yet
 
-War bands fight over cattle, but there are no battles between armies, and you can't take a rival's land.
+War bands fight over cattle, but there are no battles between armies, and you can't take a rival's land. Raiding a rival's granary and sending another ruler a gift of grain are on their way.
 
 Being Ard Rí is an honour with no powers yet. Marriages and bringing disputes to the Ard Rí are planned.
